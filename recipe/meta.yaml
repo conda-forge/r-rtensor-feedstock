@@ -3,7 +3,7 @@
 
 package:
   name: r-rtensor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 80854e7bf759a893d1ae047e02b048c9048643b6e98ee7ad6cbc8eb22557561e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
